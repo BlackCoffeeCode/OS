@@ -61,7 +61,7 @@ int main(){
 }
 
 procedure -> nano x.c 
-             ctrl + x (save)
+             ctrl + O (save)
              gcc x.c 
              ./a.out 
 
